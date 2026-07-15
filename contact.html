@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summit Accountancy | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Summit Accountancy</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Contact Us</h2>
+
+        <p>Email: info@summitaccountancy.com</p>
+        <p>Telephone: +592 651 4956</p>
+        <p> Address: 93 Belair Street, Albouystown, Georgetown, Guyana </p>
+        <p> Business Hours :
+          . Monday - Friday : 8:00 AM -5:00 PM
+          . Saturday : 9:00 AM -1 :00 PM
+          . Sunday : Closed   
+        </p>
+       
+
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="service">Service Required:</label>
+            <select id="service" name="service">
+                <option value="bookkeeping">Bookkeeping</option>
+                <option value="tax">Tax Preparation</option>
+                <option value="payroll">Payroll Services</option>
+                <option value="advice">Financial Advice</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit">Submit Enquiry</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Our Location</h2>
+
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps?q=Georgetown,Guyana&output=embed"
+                width="100%"
+                height="400"
+                style="border:0;"
+                loading="lazy"
+                title="Map showing Summit Accountancy location">
+            </iframe>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Summit Accountancy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
